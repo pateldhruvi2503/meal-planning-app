@@ -1,15 +1,37 @@
+# Mac system files
 .DS_Store
-__pycache__
-env
-credentials.txt
-meal_app/meal_plans/saved_meal_plans/*
-notes.txt
-full_database_backup*
-saved_meal_plans/*
 
-venvActivate
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+mealenv/
+
+# Logs
 *.log
 server.err.log
 server.out.log
-.venv/
 
+# Database files
+*.db
+full_database_backup*
+
+# Sensitive files
+credentials.txt
+
+# Temporary / saved data
+saved_meal_plans/
+meal_app/meal_plans/saved_meal_plans/
+
+# Environment variables
+.env
+.env.*
+
+# VSCode settings
+.vscode/
