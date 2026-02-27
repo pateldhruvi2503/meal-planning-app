@@ -13,11 +13,12 @@ else:
 # Connect to the MySQL database using the provided credentials
 # This connects to the local database that stores meal information
 cnx = mysql.connector.connect(
-    host="127.0.0.1",
-    port=3308,
     user=u,
     password=p,
-    database="meals"
+    host="127.0.0.1",
+    port=3306,
+    database="meal_app",
+    ssl_disabled=True
 )
 
 # Create a cursor to execute SQL queries on the database
@@ -39,4 +40,4 @@ cur.close()
 cnx.close()
 
 # Print a confirmation message once the update is completed
-print(" Last_Made backfilled.")
+print("✔ Last_Made backfilled.")

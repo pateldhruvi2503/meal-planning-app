@@ -63,10 +63,10 @@ def main():
     with app.app_context():
         # Create the MealsTable if it does not already exist
         with db.engine.begin() as conn:
-            conn.execute(text(CREATE_TABLE_SQL))
+            #conn.execute(text(CREATE_TABLE_SQL))
 
             # Remove any existing rows so only the current sample data is stored
-            conn.execute(text("TRUNCATE TABLE MealsTable"))
+            conn.execute(text("DELETE FROM MealsTable"))
 
         # Insert or update each meal from the JSON file
         with db.engine.begin() as conn:

@@ -7,8 +7,6 @@ class Config(object):
     FLASK_ENV = 'development'
     SECRET_KEY = token_urlsafe(16)
 
-    # Use SQLAlchemy with mysql-connector on your Docker MySQL (port 3308)
-    SQLALCHEMY_DATABASE_URI = (
-    "mysql+pymysql://meals_user:MealsPwd!123@127.0.0.1:3308/meals?charset=utf8mb4"
-    )
+    # MySQL (Homebrew) connection
+    SQLALCHEMY_DATABASE_URI = "mysql+pymysql://root@localhost/meal_app"
     SQLALCHEMY_TRACK_MODIFICATIONS = False
